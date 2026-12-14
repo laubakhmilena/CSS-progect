@@ -10,6 +10,8 @@
 
 </div>
 
+[Открыть учебные работы](https://laubakhmilena.github.io/CSS-progect/) · [Файлы для GitHub Pages](docs/)
+
 ## О проекте
 
 В `CSS-progect` я храню учебные задания по основам CSS.  

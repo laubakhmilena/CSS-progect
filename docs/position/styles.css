@@ -1,0 +1,31 @@
+.box-1 {
+    position:relative;
+    left:50px;
+    bottom:-50px;
+    z-index:100;
+}
+
+.box-2 {
+    position:relative;
+    left:100px;
+    z-index:10;
+}
+
+.box-3{
+ position: relative;
+ top:-200px;
+ left:100px;
+ z-index:200;
+}
+
+.box-4 {
+    position:fixed;
+    left:1350px;
+    bottom:0;
+}
+
+.box-4-inner {
+    position:absolute;
+    left:0;
+    bottom:0;
+}
